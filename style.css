@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+  color: white;
+}
+
+body {
+  background-color: black;
+}
+
+.navbar {
+  height: 50px;
+  background-color: #282025;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.logo {
+  background-image: url(../resource/image_dd6dd320-Photoroom.png);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 50px;
+  width: 100px;
+  margin: 0 5px;
+  flex-shrink: 0;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-btn {
+  background-color: #282025;
+  color: white;
+  height: 40px;
+  width: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  margin: 0 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.sb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 8px 16px;
+  width: 300px;
+  margin-left: 20px;
+  border-radius: 4px;
+}
+
+.sb input {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: medium;
+  color: #e5c7c7;
+  width: 100%;
+}
+.social {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: 16px; /* Keeps it grouped right next to the search bar */
+  flex-shrink: 0;
+}
+
+.login-btn {
+  margin-left: auto; /* Automatically pushes the login button to the far right */
+  background-color: #808000;
+  color: #282025;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+.social i {
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.social i:hover {
+  opacity: 0.75;
+  transform: translateY(-1px);
+}
+.list{
+    background-color: #282025;
+    height: 50px;
+}
+.slide{
+    height: 400px;
+    background-image: url("../resource/jujutsu-kaisen.webp");
+    background-size: cover;
+    position: relative;
+
+}
+.info{
+    background: transparent;
+    color: white;
+    width: 400px;
+    height: 200px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    margin-left: 20px;
+}
+.desibutton{
+    margin-top: 25px;
+
+}
+.watch{
+    background-color: #808000;
+    height: 40px;
+    width: 130px;
+    border-radius: 15px;
+    border: none;
+}
+.btn{
+    background-color: #282025;
+    height: 40px;
+    width: 130px;
+    border-radius: 15px;
+    border: none;
+    color: #e5c7c7;
+}
+/* Base Section Styling */
+.top-trending {
+  background-color: #201f31;
+  padding: 25px 20px;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+  color: #ffffff;
+}
+
+/* Horizontal Flex Container */
+.trending {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+/* Individual Trending Card */
+.item {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-width: 230px; /* 40px sidebar + 190px poster */
+  height: 270px;
+  flex-shrink: 0;
+}
+
+/* Left Column: Vertical Title & Rank Number */
+.number {
+  width: 40px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  box-sizing: border-box;
+  z-index: 2;
+}
+
+/* Vertical Rotated Anime Title */
+.film-title {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg); /* Reads bottom-to-top like HiAnime */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: 205px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  transition: color 0.2s ease;
+}
+
+/* Rank Number (01, 02, etc.) */
+.number span {
+  font-size: 20px;
+  font-weight: 800;
+  color: #808000;
+  line-height: 1;
+}
+
+/* Poster Image Wrapper */
+.trending .item a {
+  display: block;
+  width: 190px;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: #2b2a3c;
+}
+
+.trending .item a img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover Effects */
+.trending .item:hover .film-title {
+  color: #808000;
+}
+
+.trending .item:hover a img {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Hide legacy clearfix */
+.clearfix {
+  display: none;
+}
