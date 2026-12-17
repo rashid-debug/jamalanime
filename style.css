@@ -20,7 +20,7 @@ body {
 }
 
 .logo {
-  background-image: url(resource/image_dd6dd320-Photoroom.png);
+  background-image: url("resource/image_dd6dd320-Photoroom.png");
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
