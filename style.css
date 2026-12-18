@@ -21,7 +21,7 @@ body {
 }
 
 .logo {
-  background-image: url(../resource/image_dd6dd320-Photoroom.png);
+  background-image: url("resource/image_dd6dd320-Photoroom.png");
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
@@ -114,7 +114,7 @@ body {
 }
 .slide{
     height: 450px;
-    background-image: url("../resource/jujutsu-kaisen.webp");
+    background-image: url("resource/jujutsu-kaisen.webp");
     background-size: cover;
     position: relative;
     margin-bottom: 10px;
