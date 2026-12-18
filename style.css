@@ -7,11 +7,12 @@
 }
 
 body {
-  background-color: black;
+  background-color: #201f31;
 }
 
 .navbar {
   height: 50px;
+  width: 100%;
   background-color: #282025;
   color: white;
   display: flex;
@@ -20,7 +21,7 @@ body {
 }
 
 .logo {
-  background-image: url("resource/image_dd6dd320-Photoroom.png");
+  background-image: url(../resource/image_dd6dd320-Photoroom.png);
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
@@ -79,6 +80,7 @@ body {
   gap: 14px;
   margin-left: 16px; /* Keeps it grouped right next to the search bar */
   flex-shrink: 0;
+  margin-right: 10px;
 }
 
 .login-btn {
@@ -111,10 +113,11 @@ body {
     height: 50px;
 }
 .slide{
-    height: 400px;
-    background-image: url("resource/jujutsu-kaisen.webp");
+    height: 450px;
+    background-image: url("../resource/jujutsu-kaisen.webp");
     background-size: cover;
     position: relative;
+    margin-bottom: 10px;
 
 }
 .info{
@@ -149,7 +152,7 @@ body {
 /* Base Section Styling */
 .top-trending {
   background-color: #201f31;
-  padding: 25px 20px;
+  padding: 10px 15px;
   font-family: 'Montserrat', 'Segoe UI', sans-serif;
   color: #ffffff;
 }
@@ -236,4 +239,27 @@ body {
 /* Hide legacy clearfix */
 .clearfix {
   display: none;
+}
+.about {
+  padding-top: 30px;
+  padding-bottom: 20px;
+  padding-left: 10px;
+  background-color: #100f1e;
+  height: 200px;
+}
+.logosocial{
+   height: 50px;
+   padding: 4px;
+   display: flex;
+}
+.logosocial img{
+  height: 100%;
+}
+.infor{
+  display: block;
+  font-size: 14.4px;
+  font-weight: 300;
+  opacity: 0.5;
+  margin-top: 5px;
+  margin-bottom: 5px;
 }
